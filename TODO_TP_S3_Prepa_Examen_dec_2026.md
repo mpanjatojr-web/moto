@@ -15,7 +15,7 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | |
+| Étudiant 1 : nom, prénom |  |
 | Étudiant 1 : numéro étudiant | |
 | Étudiant 1 : user Git | |
 | Étudiant 2 : nom, prénom | |
