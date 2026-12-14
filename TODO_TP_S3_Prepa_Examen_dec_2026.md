@@ -15,6 +15,7 @@
 
 | Champ | Valeur |
 |---|---|
+<<<<<<< HEAD
 | Étudiant 1 : nom, prénom |  |
 | Étudiant 1 : numéro étudiant | |
 | Étudiant 1 : user Git | |
@@ -23,6 +24,16 @@
 | Étudiant 2 : user Git | |
 | SGBD choisi (MySQL ou PostgreSQL) | |
 | Lien du dépôt Git | |
+=======
+| Étudiant 1 : nom, prénom |ANDIANARIMBOLA Mitaritsoa Mpanjato|
+| Étudiant 1 : numéro étudiant |ETU004692 |
+| Étudiant 1 : user Git |mpanjatojr-web |
+| Étudiant 2 : nom, prénom | RAKOTOARSION Miarizo |
+| Étudiant 2 : numéro étudiant | ETU004726 |
+| Étudiant 2 : user Git |Milo_Celario |
+| SGBD choisi (MySQL ou PostgreSQL) |Mysql |
+| Lien du dépôt Git |https://github.com/mpanjatojr-web/moto.git |
+>>>>>>> ab1845995a1d50bf9d8b9c57ce34e45d36fe5b30
 | Date de dernière mise à jour | |
 
 ## Avancement global
@@ -45,9 +56,9 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [X] | Dépôt Git créé et partagé avec l'enseignant |Miarizo | Fait | |
+| [X] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Mitaritsoa | fait | |
+| [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Mitaritsoa | fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
