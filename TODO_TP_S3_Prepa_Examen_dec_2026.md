@@ -50,7 +50,7 @@
 | [X] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Mitaritsoa | fait | |
 | [X] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Mitaritsoa | fait | |
 | [x] | Connexion à la base configurée et testée | Mitaritsoa |  en cours   | |
-| [ ] | Répartition des tâches entre les deux membres du binôme |  | fait | |
+| [x] | Répartition des tâches entre les deux membres du binôme | Miarizo | fait | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
 ## 1. Conception de la base de données
@@ -155,7 +155,7 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 | Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
 |---|---|---|---|
-| | | | |
+| 14-12-26 | Preparartion 0 (1 - 5)  | hard | Etape 1 |
 | | | | |
 | | | | |
 
