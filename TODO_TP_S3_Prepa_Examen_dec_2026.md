@@ -15,14 +15,14 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
+| Étudiant 1 : nom, prénom |ANDIANARIMBOLA Mitaritsoa Mpanjato|
+| Étudiant 1 : numéro étudiant |ETU004692 |
+| Étudiant 1 : user Git |mpanjatojr-web |
+| Étudiant 2 : nom, prénom | RAKOTOARSION Miarizo |
+| Étudiant 2 : numéro étudiant | ETU004726 |
+| Étudiant 2 : user Git |Milo_Celario |
+| SGBD choisi (MySQL ou PostgreSQL) |Mysql |
+| Lien du dépôt Git |https://github.com/mpanjatojr-web/moto.git |
 | Date de dernière mise à jour | |
 
 ## Avancement global
@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
+| [X] | Dépôt Git créé et partagé avec l'enseignant |Miarizo | Fait | |
 | [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
